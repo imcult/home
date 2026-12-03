@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>imcult · 修行四卷 — 静坐、格物、易与修行卡片</title>
+<meta name="description" content="imcult.life 的四个修行入口：静坐修道指南、格物实验室、易 · 观象、修行卡片。四卷都可以亲手走一遍——调身调息、格物致知、观象玩爻、随手翻卡。">
+<meta name="theme-color" content="#f0eee4">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="imcult · 修行四卷">
+<meta property="og:description" content="静坐以定心，格物以明理，观易以知变，卡片以随身。四卷功课，开卷即上手。">
+<meta property="og:url" content="https://imcult.life/">
+<meta property="og:image" content="https://imcult.life/assets/og-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="imcult · 修行四卷">
+<meta name="twitter:description" content="静坐以定心，格物以明理，观易以知变，卡片以随身。四卷功课，开卷即上手。">
+<meta name="twitter:image" content="https://imcult.life/assets/og-cover.jpg">
+<link rel="canonical" href="https://imcult.life/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%23f0eee4'/%3E%3Crect x='10' y='10' width='44' height='44' rx='2' fill='%239d3c2b'/%3E%3Ctext x='32' y='43' font-family='serif' font-size='30' text-anchor='middle' fill='%23f8f6ee'%3E修%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"imcult · 修行四卷","alternateName":"imcult","url":"https://imcult.life/","description":"静坐修道指南、格物实验室、易 · 观象、修行卡片——四个可以亲手走一遍的修行入口。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"imcult","url":"https://github.com/imcult"}}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/noto-serif-sc-400.woff2") format("woff2")}
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:600;font-display:swap;src:url("assets/fonts/noto-serif-sc-600.woff2") format("woff2")}
+:root{
+  --paper:#f0eee4;
+  --paper-2:#f8f6ee;
+  --ink:#1c2823;
+  --ink-2:#3f4c44;
+  --muted:#5f6a5e;
+  --faint:#5b6657;
+  --line:#d7d2c2;
+  --line-2:#c6c1b0;
+  --line-soft:#e4e0d2;
+  --jade:#24523d;
+  --seal:#9d3c2b;
+  --gold:#a3854c;
+  --night:#121a17;
+  --font-serif:"Noto Serif SC","Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  --font-ui:"Avenir Next","Helvetica Neue","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --shell:1240px;
+  --nav-h:68px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:calc(var(--nav-h) + 28px);
+  -webkit-text-size-adjust:100%;
+}
+body{
+  margin:0;
+  min-height:100dvh;
+  background:
+    radial-gradient(1200px 700px at 8% -10%, #fbf8ee 0%, rgba(251,248,238,0) 60%),
+    radial-gradient(1000px 620px at 106% 8%, rgba(36,82,61,.07) 0%, rgba(36,82,61,0) 58%),
+    radial-gradient(900px 700px at 50% 118%, rgba(163,133,76,.08) 0%, rgba(163,133,76,0) 60%),
+    var(--paper);
+  color:var(--ink);
+  font-family:var(--font-serif);
+  font-size:17px;
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:70;
+  pointer-events:none;
+  opacity:.035;
+  mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+::selection{background:var(--jade);color:var(--paper-2)}
+:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+h1,h2,h3,h4,p,blockquote,figure{margin:0}
+h1,h2,h3,h4{font-weight:600;text-wrap:balance;letter-spacing:.01em}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer}
+svg{display:block}
+[hidden]{display:none!important}
+
+/* ---------- shell / helpers ---------- */
+.shell{width:100%;max-width:var(--shell);margin-inline:auto;padding-inline:clamp(20px,5vw,56px)}
+.kicker{
+  display:flex;align-items:center;gap:.7rem;
+  font-family:var(--font-ui);
+  font-size:.6875rem;
+  letter-spacing:.24em;
+  color:var(--seal);
+}
+.kicker::before{content:"";width:1.6rem;height:1px;background:var(--seal);opacity:.75}
+.skip-link{
+  position:fixed;top:.75rem;left:.75rem;z-index:200;
+  transform:translateY(-220%);
+  background:var(--ink);color:var(--paper-2);
+  padding:.55rem .95rem;
+  font-family:var(--font-ui);font-size:.75rem;letter-spacing:.06em;
+  transition:transform .16s ease;
+}
+.skip-link:focus{transform:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- nav ---------- */
+.site-nav{
+  position:sticky;top:0;z-index:60;
+  background:var(--paper);
+  background:color-mix(in srgb,var(--paper) 88%,transparent);
+  backdrop-filter:blur(14px) saturate(120%);
+  -webkit-backdrop-filter:blur(14px) saturate(120%);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+  height:var(--nav-h);
+  max-width:var(--shell);margin-inline:auto;
+  padding-inline:clamp(20px,5vw,56px);
+}
+.brand{display:inline-flex;align-items:center;gap:.7rem;min-width:max-content}
+.seal{
+  display:inline-grid;place-items:center;flex:0 0 auto;
+  width:2rem;height:2rem;
+  background:var(--seal);color:var(--paper-2);
+  font-family:var(--font-serif);font-size:.92rem;line-height:1;
+  border-radius:2px;
+  box-shadow:inset 0 0 0 1px rgba(255,247,232,.22),0 2px 8px rgba(120,40,20,.14);
+  transition:transform .35s var(--ease);
+}
+.brand:hover .seal{transform:rotate(-5deg)}
+.brand-text{display:flex;flex-direction:column;gap:.18rem;line-height:1.1}
+.brand-word{font-size:1rem;font-weight:600;letter-spacing:.24em;text-indent:.24em}
+.brand-sub{font-family:var(--font-ui);font-size:.625rem;letter-spacing:.22em;color:var(--muted)}
+.nav-links{display:none;align-items:center;gap:2rem}
+.nav-link{
+  position:relative;font-family:var(--font-ui);
+  font-size:.8125rem;letter-spacing:.1em;color:var(--ink-2);
+  padding-block:.45rem;transition:color .18s ease;
+}
+.nav-link::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
+  background:var(--jade);transform:scaleX(0);transform-origin:left;
+  transition:transform .25s var(--ease);
+}
+.nav-link:hover{color:var(--ink)}
+.nav-link:hover::after{transform:scaleX(1)}
+.nav-actions{display:flex;align-items:center;gap:.55rem}
+.nav-social{display:flex;align-items:center;gap:.1rem}
+.icon-link{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.25rem;height:2.25rem;border-radius:2px;
+  color:var(--muted);
+  transition:color .18s ease,background .18s ease;
+}
+.icon-link:hover{color:var(--ink);background:rgba(28,40,35,.06)}
+.icon-link svg{width:1rem;height:1rem}
+a.nav-cta{display:none}
+.menu-toggle{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.6rem;height:2.6rem;
+  border:1px solid var(--line);background:transparent;
+  transition:border-color .18s ease;
+}
+.menu-toggle:hover{border-color:var(--line-2)}
+.menu-toggle span{position:relative;display:block;width:1.05rem;height:1px;background:var(--ink);transition:transform .25s var(--ease),background .2s}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:100%;height:1px;background:var(--ink);
+  transition:transform .25s var(--ease),top .25s var(--ease);
+}
+.menu-toggle span::before{top:-5px}
+.menu-toggle span::after{top:5px}
+.site-nav.is-open .menu-toggle span{background:transparent}
+.site-nav.is-open .menu-toggle span::before{top:0;transform:rotate(45deg)}
+.site-nav.is-open .menu-toggle span::after{top:0;transform:rotate(-45deg)}
+.read-progress{position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--jade);transform:scaleX(0);transform-origin:left;will-change:transform}
+.mobile-panel{
+  position:absolute;top:100%;left:0;right:0;
+  background:var(--paper);border-bottom:1px solid var(--line);
+  box-shadow:0 26px 48px -22px rgba(28,40,35,.28);
+  max-height:calc(100dvh - var(--nav-h));overflow-y:auto;
+  animation:panel-in .22s var(--ease);
+}
+@keyframes panel-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mobile-nav{display:flex;flex-direction:column;padding:.5rem clamp(20px,5vw,56px) 1rem}
+.mobile-nav a{
+  display:flex;align-items:center;justify-content:space-between;
+  padding-block:.95rem;border-bottom:1px solid var(--line-soft);
+  font-size:1.02rem;
+}
+.mobile-nav a svg{color:var(--muted)}
+.mobile-nav .mobile-cta{
+  margin-top:1rem;padding:.85rem 1rem;
+  justify-content:center;gap:.5rem;
+  background:var(--jade);color:var(--paper-2);border:1px solid var(--jade);
+  font-family:var(--font-ui);font-size:.82rem;letter-spacing:.1em;
+}
+.mobile-social{display:flex;flex-wrap:wrap;gap:.5rem;padding:0 clamp(20px,5vw,56px) 1.1rem}
+.mobile-social a{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.55rem .8rem;
+  border:1px solid var(--line);
+  font-family:var(--font-ui);font-size:.7rem;letter-spacing:.04em;color:var(--ink-2);
+  transition:border-color .18s ease,color .18s ease;
+}
+.mobile-social a:hover{border-color:var(--line-2);color:var(--ink)}
+.mobile-social svg{width:.9rem;height:.9rem;color:var(--muted)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  min-height:2.9rem;padding-inline:1.35rem;
+  border-radius:2px;
+  font-family:var(--font-ui);font-size:.8125rem;letter-spacing:.08em;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .14s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn svg{transition:transform .22s var(--ease)}
+.btn-primary{background:var(--jade);border:1px solid var(--jade);color:#f3f6ed}
+.btn-primary:hover{background:#1c4532;border-color:#1c4532}
+.btn-primary:hover svg{transform:translateX(3px)}
+.btn-ghost{border:1px solid var(--line-2);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--jade);color:var(--jade)}
+.btn-ghost:hover svg{transform:translateY(2px)}
+.btn-sm{min-height:2.35rem;padding-inline:.95rem;font-size:.75rem}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+  min-height:calc(100vh - var(--nav-h));
+  min-height:calc(100svh - var(--nav-h));
+}
+.hero::before{
+  content:"";position:absolute;pointer-events:none;
+  top:-28%;right:-14%;width:58vw;height:58vw;max-width:820px;max-height:820px;
+  border-radius:999px;
+  background:radial-gradient(circle,rgba(36,82,61,.075),rgba(36,82,61,0) 66%);
+}
+.hero-grid{
+  position:relative;
+  display:grid;grid-template-columns:1fr;
+  gap:clamp(2.6rem,5vw,4rem);align-items:center;
+  padding-block:clamp(2.6rem,6vw,4.6rem);
+}
+.hero-copy{max-width:39rem}
+.hero-eyebrow{
+  display:flex;align-items:center;gap:.75rem;
+  color:var(--ink-2);
+  font-family:var(--font-ui);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;
+}
+.hero-eyebrow::before{content:"";width:1.9rem;height:1px;background:var(--jade);opacity:.6}
+.hero h1{
+  margin-top:clamp(1.4rem,3vw,2.1rem);
+  font-size:clamp(2.55rem,6.6vw,4.9rem);
+  line-height:1.12;
+  letter-spacing:0;
+}
+.hero h1 .dot{color:var(--jade)}
+.hero-sub{
+  max-width:31em;
+  margin-top:clamp(1.3rem,2.6vw,1.9rem);
+  color:var(--ink-2);
+  font-size:clamp(1rem,1.25vw,1.08rem);
+  line-height:2.05;
+}
+.hero-sub .hs-q{display:inline}
+@media (max-width:440px){
+  .hero-sub .hs-q{display:block}
+  .hero-sub .hs-br{display:none}
+}
+.hero-sub em{font-style:normal;color:var(--ink);white-space:nowrap;box-shadow:inset 0 -.45em 0 rgba(163,133,76,.2)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:clamp(1.7rem,3vw,2.4rem)}
+.hero-meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;
+  margin-top:clamp(1.5rem,2.6vw,2rem);
+  color:var(--muted);
+  font-family:var(--font-ui);font-size:.7rem;letter-spacing:.14em;
+}
+.hero-meta i{width:3px;height:3px;border-radius:50%;background:var(--line-2)}
+.plate{
+  position:relative;
+  width:100%;max-width:520px;justify-self:center;
+  aspect-ratio:1;
+  border:1px solid var(--line);
+  background:
+    radial-gradient(120% 120% at 18% 10%,rgba(255,255,255,.75),rgba(255,255,255,0) 52%),
+    var(--paper-2);
+  box-shadow:0 32px 64px -40px rgba(28,40,35,.3);
+}
+.plate svg{width:100%;height:100%}
+.plate .corner{position:absolute;width:13px;height:13px;border:1px solid var(--line-2);pointer-events:none}
+.plate .c1{left:9px;top:9px;border-right:0;border-bottom:0}
+.plate .c2{right:9px;top:9px;border-left:0;border-bottom:0}
+.plate .c3{left:9px;bottom:9px;border-right:0;border-top:0}
+.plate .c4{right:9px;bottom:9px;border-left:0;border-top:0}
+.plate-cap{
+  position:absolute;left:22px;bottom:18px;
+  font-family:var(--font-ui);font-size:.625rem;letter-spacing:.2em;color:var(--muted);
+}
+.plate-vert{
+  position:absolute;right:17px;top:50%;transform:translateY(-50%);
+  writing-mode:vertical-rl;text-orientation:upright;
+  font-size:.7rem;letter-spacing:.34em;color:var(--muted);
+}
+.plate text{font-family:var(--font-serif)}
+.hero-cue{
+  position:absolute;left:50%;bottom:clamp(10px,2vw,18px);transform:translateX(-50%);
+  display:inline-flex;align-items:center;gap:.55rem;
+  padding:.4rem .2rem;
+  font-family:var(--font-ui);font-size:.6rem;letter-spacing:.24em;
+  color:var(--muted);
+  transition:color .2s ease;
+}
+.hero-cue svg{transition:transform .25s var(--ease)}
+.hero-cue:hover{color:var(--ink)}
+.hero-cue:hover svg{transform:translateY(3px)}
+.plate .node-dot{transform-box:fill-box;transform-origin:center}
+.plate .breath{transform-box:fill-box;transform-origin:center;animation:breath 8s ease-in-out infinite}
+.plate .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 160s linear infinite}
+.taiji-orbit{color:#29342d;opacity:.62}
+@keyframes breath{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.16);opacity:.95}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+
+/* ---------- section head ---------- */
+.section{padding-block:clamp(3.4rem,7vw,6rem)}
+.section + .section{padding-top:0}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:2rem;
+  padding-top:clamp(1.4rem,2.6vw,2rem);
+  border-top:1px solid var(--line);
+  margin-bottom:clamp(2rem,4vw,3.4rem);
+}
+.sec-head h2{
+  margin-top:.85rem;
+  font-size:clamp(1.85rem,3.6vw,2.9rem);
+  line-height:1.42;
+}
+.sec-note{
+  flex:0 0 auto;
+  color:var(--muted);
+  font-family:var(--font-ui);font-size:.68rem;letter-spacing:.16em;
+  padding-bottom:.5rem;
+}
+
+/* ---------- volumes ---------- */
+.volume-grid{
+  display:grid;grid-template-columns:1fr;
+  gap:clamp(.9rem,1.6vw,1.35rem);
+}
+.card{
+  position:relative;
+  display:flex;flex-direction:column;
+  padding:clamp(1.15rem,2vw,1.5rem);
+  background:var(--paper-2);
+  border:1px solid var(--line);
+  color:var(--ink);
+  transition:transform .3s var(--ease),border-color .3s ease,box-shadow .3s ease;
+}
+.card:hover,.card:focus-visible{
+  transform:translateY(-4px);
+  border-color:var(--line-2);
+  box-shadow:0 26px 50px -30px rgba(28,40,35,.4);
+}
+.card:hover .seal-mini{transform:rotate(-5deg) scale(1.05)}
+.card:hover .go{color:var(--jade)}
+.card:hover .go svg{transform:translate(3px,-3px)}
+.card:hover .art img{transform:scale(1.045)}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.vol-tag{font-family:var(--font-ui);font-size:.65rem;letter-spacing:.22em;color:var(--muted)}
+.seal-mini{
+  display:inline-grid;place-items:center;
+  width:2.35rem;height:2.35rem;
+  border:1px solid var(--seal);
+  color:var(--seal);
+  background:rgba(157,60,43,.045);
+  font-family:var(--font-serif);font-size:1.02rem;line-height:1;
+  border-radius:2px;
+  transition:transform .3s var(--ease);
+}
+.art{
+  position:relative;overflow:hidden;
+  margin-top:1.1rem;height:156px;
+  border:1px solid var(--line-soft);
+  background-image:
+    linear-gradient(rgba(28,40,35,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(28,40,35,.045) 1px,transparent 1px);
+  background-size:24px 24px,24px 24px;
+}
+.art-jing{
+  background-color:#edf0e7;
+  background-image:
+    linear-gradient(rgba(36,82,61,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(36,82,61,.055) 1px,transparent 1px);
+}
+.art-jing .ring{border-color:#b6c4b5}
+.art-jing .xi{color:var(--jade)}
+.art-ge{
+  background-color:#f5ecd9;
+  background-image:
+    linear-gradient(rgba(157,60,43,.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(157,60,43,.06) 1px,transparent 1px);
+}
+.art-ge .g6-grid span{
+  border-color:#dfcbb0;background:#fbf5e8;color:#5c4835;
+  font-family:"Kaiti SC","KaiTi","STKaiti",var(--font-serif);
+  font-size:1.02rem;
+}
+.art-ge .g6-grid span.hi{color:var(--seal);border-color:#d3ad8f;background:rgba(157,60,43,.07)}
+.art .wm{
+  position:absolute;right:.4rem;top:-.6rem;
+  font-size:5.6rem;line-height:1;
+  color:var(--ink);opacity:.07;pointer-events:none;user-select:none;
+}
+.art-jing .wm{color:var(--jade);opacity:.07}
+.art-ge .wm{color:var(--seal);opacity:.06}
+.art-cap{
+  position:absolute;left:.8rem;bottom:.6rem;
+  font-family:var(--font-ui);font-size:.625rem;letter-spacing:.14em;color:var(--muted);
+}
+.art .ring{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  border:1px solid var(--line-2);border-radius:50%;
+}
+.art .r1{width:120px;height:120px}
+.art .r2{width:88px;height:88px;border-style:dashed;opacity:.85}
+.art .r3{width:56px;height:56px;background:rgba(36,82,61,.04)}
+.art .xi{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  background:var(--paper-2);border:1px solid var(--line-2);
+  color:var(--jade);font-size:.85rem;z-index:1;
+}
+.art .axis{position:absolute;left:50%;top:50%;background:var(--line-2);opacity:.5}
+.art .axis.x{width:150px;height:1px;transform:translate(-50%,-50%)}
+.art .axis.y{width:1px;height:150px;transform:translate(-50%,-50%)}
+.g6-grid{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  display:grid;grid-template-columns:repeat(2,2.1rem);gap:.3rem;
+}
+.g6-grid span{
+  display:grid;place-items:center;aspect-ratio:1;
+  border:1px solid var(--line);
+  background:rgba(248,246,238,.92);
+  font-size:.92rem;color:var(--ink-2);
+}
+.g6-grid span.hi{color:var(--seal);border-color:#dcc0ac;background:rgba(157,60,43,.055)}
+.art-night{background:var(--night);border-color:#243029}
+.art-night img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  opacity:.92;transition:transform .6s var(--ease);
+}
+.art-night::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(9,14,13,.52) 0%,rgba(9,14,13,.14) 26%,rgba(9,14,13,.24) 58%,rgba(9,14,13,.8) 100%);
+}
+.art-night .art-cap{color:rgba(240,238,228,.72);z-index:2}
+.art-night .art-eyebrow{
+  position:absolute;left:.8rem;top:.65rem;z-index:2;
+  font-family:var(--font-ui);font-size:.56rem;letter-spacing:.2em;
+  color:rgba(240,238,228,.8);
+  text-shadow:0 1px 3px rgba(0,0,0,.8);
+}
+.art-yi{
+  background-color:#f3eee1;
+  background-image:
+    radial-gradient(circle at 84% 16%,rgba(157,60,43,.07),rgba(157,60,43,0) 58%),
+    linear-gradient(rgba(28,40,35,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(28,40,35,.045) 1px,transparent 1px);
+  background-size:auto,24px 24px,24px 24px;
+}
+.art-yi .wm{color:var(--gold);opacity:.18}
+.yi-cast{
+  position:absolute;inset:0;
+  display:flex;align-items:center;justify-content:center;gap:.5rem;
+}
+.yi-hex{
+  display:flex;flex-direction:column;align-items:center;gap:.24rem;
+  padding:.42rem .55rem .38rem;
+  background:rgba(248,246,238,.94);
+  border:1px solid var(--line-soft);
+  box-shadow:0 14px 28px -22px rgba(28,40,35,.55);
+}
+.yi-tag{font-family:var(--font-ui);font-size:.5rem;letter-spacing:.08em;color:var(--faint);white-space:nowrap}
+.yi-lines{display:flex;flex-direction:column;gap:4px;width:46px}
+.yi-lines i{display:block;height:4px;border-radius:1px;background:var(--ink)}
+.yi-lines i.yin{background:linear-gradient(90deg,var(--ink) 0 41%,transparent 41% 59%,var(--ink) 59% 100%)}
+.yi-lines i.changed{background:var(--seal);position:relative}
+.yi-lines i.yin.changed{background:linear-gradient(90deg,var(--seal) 0 41%,transparent 41% 59%,var(--seal) 59% 100%)}
+.yi-lines i.changed::after{
+  content:"";position:absolute;right:-6px;top:50%;
+  width:3px;height:3px;border-radius:50%;background:var(--seal);transform:translateY(-50%);
+}
+.yi-name{font-size:.82rem;line-height:1.25;letter-spacing:.14em;text-indent:.14em;color:var(--ink)}
+.yi-arrow{
+  font-family:var(--font-ui);font-size:.56rem;line-height:1.7;letter-spacing:.06em;
+  color:var(--gold);text-align:center;white-space:nowrap;
+}
+.card-body{display:flex;flex-direction:column;flex:1;padding-top:1.1rem}
+.card h3{font-size:clamp(1.22rem,1.6vw,1.4rem);line-height:1.5}
+.card-src{
+  margin-top:.35rem;
+  font-family:var(--font-ui);font-size:.68rem;letter-spacing:.04em;color:var(--muted);
+  word-break:keep-all;text-wrap:wrap;
+}
+.card-desc{margin-top:.85rem;margin-bottom:1.4rem;color:var(--ink-2);font-size:.92rem;line-height:1.95}
+.card-foot{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;
+  padding-top:1.1rem;border-top:1px solid var(--line-soft);
+  margin-top:auto;
+}
+.card-url{font-family:var(--font-ui);font-size:.66rem;letter-spacing:.03em;color:var(--muted);word-break:break-all}
+.go{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--font-ui);font-size:.72rem;letter-spacing:.12em;white-space:nowrap;transition:color .2s ease}
+.go svg{transition:transform .25s var(--ease)}
+
+/* ---------- origin ---------- */
+.origin-lead{
+  max-width:34em;
+  margin-top:-.4rem;margin-bottom:clamp(2rem,4vw,3rem);
+  color:var(--ink-2);font-size:1rem;line-height:2;
+}
+.origin-grid{
+  display:grid;grid-template-columns:1fr;gap:clamp(1.6rem,3.4vw,2.6rem);
+}
+.origin-item{padding-top:1.3rem;border-top:1px solid var(--line-soft)}
+.origin-item .o-no{
+  display:block;font-family:var(--font-ui);font-size:.64rem;letter-spacing:.2em;color:var(--seal);
+}
+.origin-item h3{margin-top:.55rem;font-size:1.18rem;letter-spacing:.06em}
+.origin-item p{margin-top:.55rem;color:var(--ink-2);font-size:.92rem;line-height:1.95}
+.origin-item .o-from{display:block;margin-top:.9rem;font-family:var(--font-ui);font-size:.64rem;letter-spacing:.1em;color:var(--faint)}
+.quote{
+  position:relative;
+  margin-top:clamp(2.8rem,6vw,4.6rem);
+  padding-block:clamp(2rem,4vw,3rem);
+  border-top:1px solid var(--line-soft);
+  text-align:center;
+}
+.quote blockquote{
+  font-size:clamp(1.22rem,2.3vw,1.72rem);
+  line-height:1.95;
+  letter-spacing:.02em;
+  max-width:26em;margin-inline:auto;
+}
+.quote cite{
+  display:block;margin-top:1.1rem;
+  font-family:var(--font-ui);font-style:normal;font-size:.66rem;letter-spacing:.22em;color:var(--muted);
+}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr;gap:clamp(2rem,4vw,3.6rem)}
+.about-copy p{color:var(--ink-2);font-size:.97rem;line-height:2.05;max-width:34em}
+.about-copy p + p{margin-top:1rem}
+.about-copy p strong{color:var(--ink);font-weight:600}
+.sources{margin-top:clamp(2rem,3.5vw,2.6rem)}
+.sources h3{
+  font-family:var(--font-ui);font-size:.66rem;letter-spacing:.22em;color:var(--muted);
+  padding-bottom:.7rem;border-bottom:1px solid var(--line-soft);
+}
+.sources ol{list-style:none;margin:0;padding:0}
+.sources li{
+  display:flex;gap:.9rem;align-items:baseline;
+  padding:.8rem 0;border-bottom:1px dotted var(--line);
+  font-size:.88rem;color:var(--ink-2);line-height:1.8;
+}
+.sources li span{
+  flex:0 0 auto;font-family:var(--font-ui);font-size:.64rem;letter-spacing:.12em;color:var(--faint);
+}
+.about-note{margin-top:1.6rem;font-family:var(--font-ui);font-size:.66rem;letter-spacing:.08em;color:var(--faint);line-height:1.9}
+
+/* ---------- footer ---------- */
+.site-footer{
+  margin-top:clamp(3.6rem,8vw,6.5rem);
+  background:var(--night);
+  color:#e9e6d9;
+  position:relative;
+}
+.site-footer::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:radial-gradient(700px 320px at 12% 0%,rgba(36,82,61,.35),transparent 70%),
+             radial-gradient(600px 300px at 92% 108%,rgba(157,60,43,.16),transparent 70%);
+}
+.footer-inner{position:relative;padding-block:clamp(2.8rem,5vw,4.2rem) 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:2.4rem;padding-bottom:clamp(2rem,4vw,3rem);border-bottom:1px solid rgba(233,230,217,.14)}
+.footer-brand{max-width:22rem}
+.footer-brand-row{display:flex;align-items:center;gap:.8rem}
+.footer-brand-row .seal{width:2.5rem;height:2.5rem;font-size:1.15rem}
+.footer-word{font-size:1.28rem;letter-spacing:.26em;text-indent:.26em;font-weight:600}
+.footer-tagline{margin-top:1rem;color:rgba(233,230,217,.72);font-size:.9rem;line-height:1.95}
+.footer-col h4{font-family:var(--font-ui);font-size:.62rem;font-weight:500;letter-spacing:.24em;color:rgba(233,230,217,.6);text-transform:uppercase}
+.footer-col ul{list-style:none;margin:.9rem 0 0;padding:0}
+.footer-col li + li{margin-top:.15rem}
+.footer-col a{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding-block:.32rem;
+  color:rgba(233,230,217,.8);font-size:.83rem;letter-spacing:.03em;
+  transition:color .18s ease;
+}
+.footer-col a:hover{color:#f3f6ed}
+.footer-col a svg{opacity:.45}
+.footer-col a:hover svg{opacity:.9}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.5rem;
+  padding-top:1.5rem;
+  font-family:var(--font-ui);font-size:.64rem;letter-spacing:.08em;color:rgba(233,230,217,.62);
+}
+.footer-bottom a{color:rgba(233,230,217,.78);display:inline-flex;align-items:center;gap:.35rem;padding-block:.35rem}
+.footer-bottom a:hover{color:#f3f6ed}
+
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media (min-width:560px){
+  .volume-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (min-width:720px){
+  .origin-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr}
+  .footer-brand{grid-column:1/-1}
+}
+@media (min-width:900px){
+  .nav-links{display:flex}
+  a.nav-cta{display:inline-flex}
+  .menu-toggle{display:none}
+  .mobile-panel{display:none}
+}
+@media (min-width:960px){
+  .hero-grid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr)}
+  .plate{justify-self:end}
+  .about-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr 1fr}
+  .footer-brand{grid-column:auto}
+}
+@media (min-width:1120px){
+  .volume-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .origin-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:959px){
+  .sec-note{display:none}
+}
+@media (max-width:719px){
+  .hero-cue{display:none}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  :root{--nav-h:60px}
+  .brand-sub{display:none}
+  .art{height:148px}
+  .quote br,.origin-lead br{display:none}
+}
+/* ---------- no-js fallback ---------- */
+html:not(.js) .menu-toggle{display:none}
+html:not(.js) .nav-inner{flex-wrap:wrap;height:auto;padding-block:.7rem}
+html:not(.js) .nav-links{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.site-footer :focus-visible{outline-color:#e9e6d9}
+
+/* ---------- print ---------- */
+@media print{
+  .site-nav{position:static;background:#fff}
+  .js .reveal{opacity:1!important;transform:none!important}
+  .hero-cue,.read-progress,.menu-toggle,.skip-link{display:none!important}
+  .site-footer{background:#fff!important;color:#1c2823!important}
+  .site-footer::before,.site-footer::after{display:none!important}
+  .footer-tagline,.footer-col h4,.footer-col a,.footer-bottom,.footer-bottom a{color:#3f4c44!important}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body id="top">
+
+<a class="skip-link" href="#main">跳到正文</a>
+
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="imcult 修行四卷，回到顶部">
+      <span class="seal" aria-hidden="true">修</span>
+      <span class="brand-text">
+        <span class="brand-word">imcult</span>
+        <span class="brand-sub">修行四卷</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="站点导航">
+      <a class="nav-link" href="#volumes">四卷</a>
+      <a class="nav-link" href="#origin">同源</a>
+      <a class="nav-link" href="#about">关于</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="nav-social">
+        <a class="icon-link" href="https://github.com/imcult" target="_blank" rel="noopener noreferrer" aria-label="imcult 的 GitHub（在新窗口打开）">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        </a>
+        <a class="icon-link" href="https://x.com/imcult_life" target="_blank" rel="noopener noreferrer" aria-label="imcult 的 X（在新窗口打开）">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>
+        </a>
+      </div>
+      <a class="btn btn-primary btn-sm nav-cta" href="https://nhj-jzxd-csbl.imcult.life/" target="_blank" rel="noopener noreferrer">
+        开始一坐
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="sr-only">（在新窗口打开）</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="打开菜单">
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-panel" id="mobileMenu" hidden>
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <a href="#volumes">四卷 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#origin">同源 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#about">关于 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="mobile-cta" href="https://nhj-jzxd-csbl.imcult.life/" target="_blank" rel="noopener noreferrer">
+        开始一坐
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="sr-only">（在新窗口打开）</span></a>
+    </nav>
+    <div class="mobile-social">
+      <a href="https://github.com/imcult" target="_blank" rel="noopener noreferrer" aria-label="imcult 的 GitHub（在新窗口打开）">
+        <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        github.com/imcult
+      </a>
+      <a href="https://x.com/imcult_life" target="_blank" rel="noopener noreferrer" aria-label="imcult 的 X（在新窗口打开）">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>
+        X · @imcult_life
+      </a>
+    </div>
+  </div>
+
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- ============ hero ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="hero-eyebrow reveal" lang="en">Immortal Cultivation</p>
+        <h1 id="heroTitle" class="reveal" style="--d:.08s">修行有四卷，<br>开卷即上手<span class="dot">。</span></h1>
+        <p class="hero-sub reveal" style="--d:.16s">
+          <span class="hs-q">静坐以定心，格物以明理，</span><span class="hs-q">观易以知变，卡片以随身。</span><br class="hs-br">
+          四卷都不是讲讲而已——<em>每一步，都可以亲手走一遍</em>。
+        </p>
+        <div class="hero-actions reveal" style="--d:.24s">
+          <a class="btn btn-primary" href="https://nhj-jzxd-csbl.imcult.life/" target="_blank" rel="noopener noreferrer">
+            从静坐开始
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="sr-only">（在新窗口打开）</span></a>
+          <a class="btn btn-ghost" href="#volumes">
+            先看四卷
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero-meta reveal" style="--d:.34s">
+          <span>四卷</span><i aria-hidden="true"></i>
+          <span>皆可动手</span><i aria-hidden="true"></i>
+          <span>不必按顺序</span>
+        </div>
+      </div>
+
+      <figure class="plate reveal" style="--d:.2s" aria-label="四卷合一图记：静、格、易、修四卷围合一个道字">
+        <svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+          <defs>
+            <pattern id="hairgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+              <path d="M24 0H0V24" fill="none" stroke="#1c2823" stroke-opacity=".07" stroke-width="1"/>
+            </pattern>
+            <g id="taiji">
+              <circle r="10" fill="#f8f6ee" stroke="currentColor" stroke-width="1.2" stroke-opacity=".9"/>
+              <path d="M0,-10A10,10 0 0 1 0,10A5,5 0 0 0 0,0A5,5 0 0 1 0,-10Z" fill="currentColor"/>
+              <circle cx="0" cy="5" r="1.6" fill="#f8f6ee"/>
+              <circle cx="0" cy="-5" r="1.6" fill="currentColor"/>
+            </g>
+          </defs>
+          <rect x="0" y="0" width="480" height="480" fill="url(#hairgrid)"/>
+          <g fill="none">
+            <g class="orbit taiji-orbit">
+              <use href="#taiji" transform="translate(269.65 90.92)"/>
+              <use href="#taiji" transform="translate(324.45 113.62)"/>
+              <use href="#taiji" transform="translate(366.38 155.55)"/>
+              <use href="#taiji" transform="translate(389.08 210.35)"/>
+              <use href="#taiji" transform="translate(389.08 269.65)"/>
+              <use href="#taiji" transform="translate(366.38 324.45)"/>
+              <use href="#taiji" transform="translate(324.45 366.38)"/>
+              <use href="#taiji" transform="translate(269.65 389.08)"/>
+              <use href="#taiji" transform="translate(210.35 389.08)"/>
+              <use href="#taiji" transform="translate(155.55 366.38)"/>
+              <use href="#taiji" transform="translate(113.62 324.45)"/>
+              <use href="#taiji" transform="translate(90.92 269.65)"/>
+              <use href="#taiji" transform="translate(90.92 210.35)"/>
+              <use href="#taiji" transform="translate(113.62 155.55)"/>
+              <use href="#taiji" transform="translate(155.55 113.62)"/>
+              <use href="#taiji" transform="translate(210.35 90.92)"/>
+            </g>
+            <circle cx="240" cy="240" r="176" stroke="#c6c0ac" stroke-width="1" opacity=".8"/>
+            <circle cx="240" cy="240" r="132" stroke="#d7d2c2" stroke-width="1"/>
+            <circle cx="240" cy="240" r="88" stroke="#c6c0ac" stroke-width="1" opacity=".8"/>
+            <path d="M240 108A132 132 0 0 1 372 240" stroke="#24523d" stroke-width="2" opacity=".6"/>
+            <path d="M372 240A132 132 0 0 1 240 372" stroke="#9d3c2b" stroke-width="2" opacity=".55"/>
+            <path d="M240 372A132 132 0 0 1 108 240" stroke="#a3854c" stroke-width="2" opacity=".6"/>
+            <path d="M108 240A132 132 0 0 1 240 108" stroke="#3f4c44" stroke-width="2" opacity=".4"/>
+            <line x1="240" y1="240" x2="240" y2="108" stroke="#c6c0ac" stroke-width="1" opacity=".55"/>
+            <line x1="240" y1="240" x2="372" y2="240" stroke="#c6c0ac" stroke-width="1" opacity=".55"/>
+            <line x1="240" y1="240" x2="240" y2="372" stroke="#c6c0ac" stroke-width="1" opacity=".55"/>
+            <line x1="240" y1="240" x2="108" y2="240" stroke="#c6c0ac" stroke-width="1" opacity=".55"/>
+            <circle class="breath" cx="240" cy="240" r="60" fill="#24523d" fill-opacity=".05" stroke="#24523d" stroke-opacity=".28"/>
+            <circle cx="240" cy="240" r="44" fill="#f8f6ee" stroke="#d7d2c2"/>
+          </g>
+          <g fill="#24523d">
+            <circle class="node-dot" cx="240" cy="108" r="3.2"/>
+            <text x="240" y="74" text-anchor="middle" font-size="15" fill="#1c2823" letter-spacing="2">静</text>
+          </g>
+          <g fill="#9d3c2b">
+            <circle class="node-dot" cx="372" cy="240" r="3.2"/>
+            <text x="410" y="245" text-anchor="middle" font-size="15" fill="#1c2823" letter-spacing="2">格</text>
+          </g>
+          <g fill="#a3854c">
+            <circle class="node-dot" cx="240" cy="372" r="3.2"/>
+            <text x="240" y="406" text-anchor="middle" font-size="15" fill="#1c2823" letter-spacing="2">易</text>
+          </g>
+          <g fill="#3f4c44">
+            <circle class="node-dot" cx="108" cy="240" r="3.2"/>
+            <text x="70" y="245" text-anchor="middle" font-size="15" fill="#1c2823" letter-spacing="2">修</text>
+          </g>
+          <g transform="rotate(-3 240 240)">
+            <rect x="218" y="218" width="44" height="44" rx="2" fill="#9d3c2b"/>
+            <rect x="218" y="218" width="44" height="44" rx="2" fill="none" stroke="#f8f6ee" stroke-opacity=".28"/>
+            <text x="240" y="247" text-anchor="middle" font-size="24" fill="#f8f6ee">道</text>
+          </g>
+        </svg>
+        <span class="corner c1" aria-hidden="true"></span>
+        <span class="corner c2" aria-hidden="true"></span>
+        <span class="corner c3" aria-hidden="true"></span>
+        <span class="corner c4" aria-hidden="true"></span>
+        <span class="plate-cap">图记 · 四卷</span>
+        <span class="plate-vert">以古法 修今心</span>
+      </figure>
+    </div>
+    <a class="hero-cue" href="#volumes">四卷 · 目录
+      <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <!-- ============ volumes ============ -->
+  <section class="section" id="volumes" aria-labelledby="volumesTitle">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <div>
+          <p class="kicker">目录 · 四卷</p>
+          <h2 id="volumesTitle">择一卷，先动起手来。</h2>
+        </div>
+        <p class="sec-note">四卷各自独立 · 顺序随意</p>
+      </div>
+
+      <div class="volume-grid">
+
+        <a class="card reveal" href="https://nhj-jzxd-csbl.imcult.life/" target="_blank" rel="noopener noreferrer" style="--d:.02s">
+          <div class="card-head">
+            <span class="vol-tag">卷壹</span>
+            <span class="seal-mini" aria-hidden="true">静</span>
+          </div>
+          <div class="art art-jing" aria-hidden="true">
+            <span class="wm">壹</span>
+            <span class="ring r1"></span>
+            <span class="ring r2"></span>
+            <span class="ring r3"></span>
+            <span class="axis x"></span>
+            <span class="axis y"></span>
+            <span class="xi">息</span>
+            <span class="art-cap">调身 · 调息 · 调心</span>
+          </div>
+          <div class="card-body">
+            <h3>静坐修道指南</h3>
+            <p class="card-src">南怀瑾 · 静坐修道与长生不老&nbsp;· 一九七三</p>
+            <p class="card-desc">把一部谈气脉与心性的旧书，整理成可以落到蒲团上的次第：调身、调息、调心。跟着呼吸圆盘，一次坐五分钟也好。</p>
+            <div class="card-foot">
+              <span class="card-url">nhj-jzxd-csbl.imcult.life</span>
+              <span class="go">入卷
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </div>
+        <span class="sr-only">（在新窗口打开）</span></a>
+
+        <a class="card reveal" href="https://xsz-zxsl.imcult.life/" target="_blank" rel="noopener noreferrer" style="--d:.1s">
+          <div class="card-head">
+            <span class="vol-tag">卷贰</span>
+            <span class="seal-mini" aria-hidden="true">格</span>
+          </div>
+          <div class="art art-ge" aria-hidden="true">
+            <span class="wm">贰</span>
+            <div class="g6-grid">
+              <span>忤</span><span>苛</span>
+              <span>赡</span><span>抚</span>
+              <span class="hi">孝</span><span class="hi">慈</span>
+            </div>
+            <span class="art-cap">归零 · 忠 · 恕 · 中庸</span>
+          </div>
+          <div class="card-body">
+            <h3>格物实验室</h3>
+            <p class="card-src">徐公子胜治 · 子学三论及批判&nbsp;· 二〇二五</p>
+            <p class="card-desc">把「格物致知」做成可以亲手走一遍的思想实验：归零、忠、恕、中庸，四步推导；六种行为齐备，没有标准答案。</p>
+            <div class="card-foot">
+              <span class="card-url">xsz-zxsl.imcult.life</span>
+              <span class="go">入卷
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </div>
+        <span class="sr-only">（在新窗口打开）</span></a>
+
+        <a class="card reveal" href="https://yi.imcult.life/" target="_blank" rel="noopener noreferrer" style="--d:.18s">
+          <div class="card-head">
+            <span class="vol-tag">卷叁</span>
+            <span class="seal-mini" aria-hidden="true">易</span>
+          </div>
+          <div class="art art-yi" aria-hidden="true">
+            <span class="wm">叁</span>
+            <div class="yi-cast">
+              <div class="yi-hex">
+                <span class="yi-tag">本卦 · 01</span>
+                <div class="yi-lines">
+                  <i></i><i></i><i></i><i></i><i></i><i class="changed"></i>
+                </div>
+                <span class="yi-name">乾</span>
+              </div>
+              <span class="yi-arrow">一爻<br>之变</span>
+              <div class="yi-hex">
+                <span class="yi-tag">之卦 · 44</span>
+                <div class="yi-lines">
+                  <i></i><i></i><i></i><i></i><i></i><i class="yin changed"></i>
+                </div>
+                <span class="yi-name">姤</span>
+              </div>
+            </div>
+            <span class="art-cap">观象 · 玩爻 · 知变</span>
+          </div>
+          <div class="card-body">
+            <h3>易 · 观象</h3>
+            <p class="card-src">周易 · 象与变 · 八卦与六十四卦</p>
+            <p class="card-desc">把「象」与「变」做成可以亲手拨动的界面：先后天八卦、六十四卦图鉴，还有两套爻变玩法。不替你算命，只陪你看清此刻的处境。</p>
+            <div class="card-foot">
+              <span class="card-url">yi.imcult.life</span>
+              <span class="go">入卷
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </div>
+        <span class="sr-only">（在新窗口打开）</span></a>
+
+        <a class="card reveal" href="https://cards.imcult.life/" target="_blank" rel="noopener noreferrer" style="--d:.26s">
+          <div class="card-head">
+            <span class="vol-tag">卷肆</span>
+            <span class="seal-mini" aria-hidden="true">修</span>
+          </div>
+          <div class="art art-night" aria-hidden="true">
+            <img src="assets/cards-preview.webp" alt="" loading="lazy" decoding="async" width="900" height="600">
+            <span class="art-eyebrow" lang="en">IMMORTAL · CARDS</span>
+            <span class="art-cap">正念 · 调息 · 图鉴</span>
+          </div>
+          <div class="card-body">
+            <h3>修行卡片</h3>
+            <p class="card-src">修行卡片图鉴 · 修行入门 / 儒学-格物致知</p>
+            <p class="card-desc">把正念、调息与格物做成卡片，收进口袋。三套 3D 场景，随手翻一张，随时起一坐。</p>
+            <div class="card-foot">
+              <span class="card-url">cards.imcult.life</span>
+              <span class="go">入卷
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </div>
+        <span class="sr-only">（在新窗口打开）</span></a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ origin ============ -->
+  <section class="section" id="origin" aria-labelledby="originTitle">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <div>
+          <p class="kicker">同源 · 一以贯之</p>
+          <h2 id="originTitle">四卷不同，指向同一件事。</h2>
+        </div>
+        <p class="sec-note">身 · 知 · 变 · 日课</p>
+      </div>
+
+      <p class="origin-lead reveal">把修行从传说里取出来，还原成可以重复的日常动作。<br>身体先安顿，道理再走通，变化能看见，最后收进口袋。</p>
+
+      <div class="origin-grid">
+        <article class="origin-item reveal">
+          <span class="o-no">01 · 身</span>
+          <h3>静坐</h3>
+          <p>先把身体安顿下来。调身、调息、调心，八秒一息；散乱与昏沉，都看得见。</p>
+          <span class="o-from">南怀瑾 · 一九七三</span>
+        </article>
+        <article class="origin-item reveal" style="--d:.1s">
+          <span class="o-no">02 · 知</span>
+          <h3>格物</h3>
+          <p>再把道理走一遍。归零、忠、恕、中庸；不背结论，自己推一遍。</p>
+          <span class="o-from">子学三论 · 二〇二五</span>
+        </article>
+        <article class="origin-item reveal" style="--d:.2s">
+          <span class="o-no">03 · 变</span>
+          <h3>观易</h3>
+          <p>再把变化看明白。一爻动，卦就变了；先看象，再读变，不急着问吉凶。</p>
+          <span class="o-from">周易 · 象与变</span>
+        </article>
+        <article class="origin-item reveal" style="--d:.3s">
+          <span class="o-no">04 · 日课</span>
+          <h3>卡片</h3>
+          <p>最后把路收进口袋。翻一张卡片，起一坐；练习慢慢变成日课。</p>
+          <span class="o-from">修行卡片 · 随身</span>
+        </article>
+      </div>
+
+      <figure class="quote reveal">
+        <blockquote>修行不是离开生活，<br>而是把生活过成可以重复的功课。</blockquote>
+        <cite>— imcult · 卷首语</cite>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ about ============ -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <div>
+          <p class="kicker">关于 · 源流</p>
+          <h2 id="aboutTitle">关于 imcult</h2>
+        </div>
+        <p class="sec-note" lang="en">immortal cultivation</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p><strong>imcult</strong> 取自 immortal cultivation。这里不做玄谈，只做可以上手的功课：把旧书里的方法拆成步骤，把结论还原成推导，把练习做成页面。</p>
+          <p>四个入口，四种节奏，同一件事——让「修行」重新变成一门可以练的手艺。</p>
+        </div>
+        <div class="reveal" style="--d:.1s">
+          <div class="sources">
+            <h3>所据 · 源流</h3>
+            <ol>
+              <li><span>壹</span>南怀瑾《静坐修道与长生不老》，一九七三年讲稿。</li>
+              <li><span>贰</span>徐公子胜治《子学三论及批判》，二〇二五年六月十四日讲稿。</li>
+              <li><span>叁</span>《周易》卦辞、大象传（通行本），易 · 观象。</li>
+              <li><span>肆</span>修行卡片图鉴：修行入门 · 儒学-格物致知。</li>
+            </ol>
+            <p class="about-note">本页为静态 HTML 页面，不加载第三方脚本，不收集访问数据。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-row">
+          <span class="seal" aria-hidden="true">修</span>
+          <span class="footer-word">imcult</span>
+        </div>
+        <p class="footer-tagline">以古法，修今心。<br>把修行做成今天可以动手的功课。</p>
+      </div>
+      <nav class="footer-col" aria-label="四卷链接">
+        <h4>四卷</h4>
+        <ul>
+          <li><a href="https://nhj-jzxd-csbl.imcult.life/" target="_blank" rel="noopener noreferrer">静坐修道指南<span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://xsz-zxsl.imcult.life/" target="_blank" rel="noopener noreferrer">格物实验室<span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://yi.imcult.life/" target="_blank" rel="noopener noreferrer">易 · 观象<span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://cards.imcult.life/" target="_blank" rel="noopener noreferrer">修行卡片<span class="sr-only">（在新窗口打开）</span></a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="源码链接">
+        <h4>源码</h4>
+        <ul>
+          <li><a href="https://github.com/imcult/nhj-jzxd-csbl" target="_blank" rel="noopener noreferrer">nhj-jzxd-csbl
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://github.com/imcult/project1" target="_blank" rel="noopener noreferrer">project1
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://github.com/imcult/yi" target="_blank" rel="noopener noreferrer">yi
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://github.com/imcult" target="_blank" rel="noopener noreferrer">github.com/imcult
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">（在新窗口打开）</span></a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="联系链接">
+        <h4>联系</h4>
+        <ul>
+          <li><a href="https://x.com/imcult_life" target="_blank" rel="noopener noreferrer">X · @imcult_life
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">（在新窗口打开）</span></a></li>
+          <li><a href="https://imcult.life/">imcult.life</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> imcult.life · 修行在日常</span>
+      <a href="#top">回到顶部
+        <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var doc = document.documentElement;
+  var nav = document.getElementById('siteNav');
+  var progress = document.getElementById('readProgress');
+  var toggle = document.getElementById('menuToggle');
+  var panel = document.getElementById('mobileMenu');
+  var year = document.getElementById('year');
+
+  if (year) year.textContent = String(new Date().getFullYear());
+
+  /* scroll progress */
+  var ticking = false;
+  function updateProgress() {
+    ticking = false;
+    var max = doc.scrollHeight - window.innerHeight;
+    var ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    progress.style.transform = 'scaleX(' + ratio + ')';
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(updateProgress); }
+  }, { passive: true });
+  window.addEventListener('resize', updateProgress, { passive: true });
+  updateProgress();
+
+  /* reveal on scroll */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* mobile menu */
+  function setMenu(open) {
+    nav.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '关闭菜单' : '打开菜单');
+    panel.hidden = !open;
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+  toggle.addEventListener('click', function () {
+    setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+  });
+  panel.addEventListener('click', function (event) {
+    if (event.target.closest('a')) setMenu(false);
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth >= 900 && toggle.getAttribute('aria-expanded') === 'true') setMenu(false);
+  });
+})();
+</script>
+</body>
+</html>
